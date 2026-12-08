@@ -86,7 +86,7 @@ A role criada na VTEX é definida em [`vtex-roles.json`](vtex-roles.json) e incl
 | Produto | Recursos |
 | --- | --- |
 | Catalog | Product Form, Category, Groups, Brands, SKUs, Sellers, Seller SKUs, Read Collections |
-| Catalog API | View Category |
+| Catalog API | View Category, View Collection |
 | OMS | View order, List Orders, Order feed subscription, View store sales stats, Feed v3 and Hook Admin |
 | PCI Gateway | View Payment Data, View Payments Sensitive Data |
 | Logistics | Logistics viewer, Logistics inventory read only, Logistics shipping read only |
@@ -94,6 +94,7 @@ A role criada na VTEX é definida em [`vtex-roles.json`](vtex-roles.json) e incl
 | Rates and Benefits | Manage benefits and rates |
 | Dynamic Storage | Read only documents, List data entity, View data entity details |
 | License Manager | Get account by identifier |
+| Seller Register | View Seller |
 
 Para alterar as permissões, edite `vtex-roles.json`. O arquivo segue o formato de payload do endpoint de criação de roles do License Manager.
 

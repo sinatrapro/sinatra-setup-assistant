@@ -284,6 +284,20 @@
       "name": "Logistics shipping read only"
     },
     {
+      "id": 575457,
+      "productName": "Seller Register",
+      "productId": 73,
+      "categoryName": "Seller Administration",
+      "categoryId": null,
+      "description": "View all sellers linked to the marketplace account described on the Seller Management page, including retrieving seller data, either from the seller list or a specific seller.",
+      "resourceKey": "view-seller",
+      "statements": null,
+      "hasAccess": true,
+      "isCustomResource": false,
+      "licenses": null,
+      "name": "View Seller"
+    },
+    {
       "id": 592028,
       "productName": "OMS",
       "productId": 19,
@@ -352,6 +366,20 @@
       "isCustomResource": false,
       "licenses": null,
       "name": "View Category"
+    },
+    {
+      "id": 2038158,
+      "productName": "Catalog API",
+      "productId": 107,
+      "categoryName": "Catalog Management",
+      "categoryId": 386,
+      "description": "View collection details.",
+      "resourceKey": "ViewCollection",
+      "statements": "[{\"actions\":[\"ViewCollection\"],\"effect\":\"allow\",\"resources\":[\"vrn:proxy:{{region}}:{{account}}:{{workspace}}:/api/catalog\"]}]",
+      "hasAccess": true,
+      "isCustomResource": false,
+      "licenses": null,
+      "name": "View Collection"
     }
   ],
   "name": "Sinatra"
